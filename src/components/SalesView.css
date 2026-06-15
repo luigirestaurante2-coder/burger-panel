@@ -1,0 +1,196 @@
+.sales-view {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.panel-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 26px;
+  letter-spacing: 1px;
+  color: #F0F0F0;
+  font-weight: 400;
+}
+
+.sales-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+}
+
+.stat-card {
+  background: #1A1A1A;
+  border: 1px solid #2C2C2C;
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+
+.stat-label {
+  font-size: 11px;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 6px;
+}
+
+.stat-value {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.stat-card.orange .stat-value { color: #FF4D00; }
+.stat-card.yellow .stat-value { color: #F5C518; font-size: 22px; }
+.stat-card.green .stat-value { color: #39D353; }
+.stat-card.blue .stat-value { color: #4EA8DE; }
+
+.sales-section {
+  background: #1A1A1A;
+  border: 1px solid #2C2C2C;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.section-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+  color: #F0F0F0;
+  font-weight: 400;
+  margin-bottom: 18px;
+}
+
+/* ─── Gráfica de barras (solo CSS) ─── */
+.hour-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  height: 180px;
+  padding-top: 20px;
+}
+
+.hour-bar-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+}
+
+.hour-bar-track {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.hour-bar {
+  width: 60%;
+  min-height: 3px;
+  background: linear-gradient(180deg, #FF4D00 0%, rgba(255, 77, 0, 0.35) 100%);
+  border-radius: 4px 4px 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+  transition: height 0.3s ease;
+}
+
+.hour-bar-count {
+  position: absolute;
+  top: -18px;
+  font-size: 11px;
+  color: #F5C518;
+  font-weight: 600;
+}
+
+.hour-label {
+  margin-top: 8px;
+  font-size: 10px;
+  color: #555;
+}
+
+/* ─── Productos más vendidos ─── */
+.product-ranking {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.product-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.product-rank {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px;
+  color: #444;
+  width: 32px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.product-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.product-name-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.product-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #F0F0F0;
+}
+
+.product-qty {
+  font-size: 11px;
+  color: #666;
+}
+
+.product-bar-track {
+  height: 8px;
+  background: #2C2C2C;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.product-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #FF4D00, #F5C518);
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+
+.product-share {
+  font-size: 10px;
+  color: #555;
+}
+
+.product-revenue {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 20px;
+  color: #39D353;
+  flex-shrink: 0;
+  text-align: right;
+  min-width: 90px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #444;
+  font-size: 14px;
+}

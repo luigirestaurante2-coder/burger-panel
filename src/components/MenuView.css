@@ -1,0 +1,135 @@
+.menu-view {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.panel-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 26px;
+  letter-spacing: 1px;
+  color: #F0F0F0;
+  font-weight: 400;
+}
+
+.menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #1A1A1A;
+  border: 1px solid #2C2C2C;
+  border-radius: 10px;
+  padding: 14px 18px;
+  transition: opacity 0.2s, border-color 0.2s;
+}
+
+.menu-row:hover { border-color: #3C3C3C; }
+
+.menu-row.unavailable { opacity: 0.5; }
+
+.menu-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.menu-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #F0F0F0;
+}
+
+.menu-category {
+  font-size: 11px;
+  color: #666;
+}
+
+.menu-price {
+  min-width: 130px;
+}
+
+.price-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: 1px solid #2C2C2C;
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: #F5C518;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.price-btn:hover { border-color: #F5C518; }
+
+.price-btn i { font-size: 14px; color: #666; }
+
+.price-input {
+  width: 130px;
+  padding: 8px 12px;
+  background: #0D0D0D;
+  border: 1px solid #FF4D00;
+  border-radius: 8px;
+  color: #F0F0F0;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+}
+
+.price-input:focus { outline: none; }
+
+.menu-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 130px;
+  justify-content: flex-end;
+}
+
+.availability-label {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.availability-label.on { color: #39D353; }
+.availability-label.off { color: #666; }
+
+.toggle-switch {
+  position: relative;
+  width: 42px;
+  height: 24px;
+  border-radius: 12px;
+  border: none;
+  background: #2C2C2C;
+  cursor: pointer;
+  transition: background 0.2s;
+  flex-shrink: 0;
+}
+
+.toggle-switch.on { background: #39D353; }
+
+.toggle-knob {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #F0F0F0;
+  transition: left 0.2s;
+}
+
+.toggle-switch.on .toggle-knob { left: 21px; }

@@ -1,0 +1,136 @@
+.ticket {
+  background: #1A1A1A;
+  border: 1px solid #2C2C2C;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  animation: slideIn 0.25s ease;
+  transition: border-color 0.2s;
+}
+
+.ticket:hover { border-color: #3C3C3C; }
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.ticket-stripe {
+  width: 4px;
+  min-width: 4px;
+  background: var(--status-color);
+}
+
+.ticket-inner {
+  flex: 1;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ticket-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px;
+  color: #333;
+  line-height: 1;
+}
+
+.ticket-time {
+  font-size: 11px;
+  color: #555;
+}
+
+.ticket-client {
+  font-size: 15px;
+  font-weight: 600;
+  color: #F0F0F0;
+}
+
+.ticket-items {
+  font-size: 13px;
+  color: #888;
+  line-height: 1.5;
+}
+
+.ticket-address {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #555;
+}
+
+.ticket-address i { font-size: 13px; }
+
+.ticket-divider {
+  height: 1px;
+  background: #2C2C2C;
+  margin: 2px 0;
+}
+
+.ticket-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ticket-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.status-badge {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.pay-method {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: #555;
+}
+
+.pay-method i { font-size: 13px; }
+
+.ticket-total {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px;
+  color: #F0F0F0;
+  letter-spacing: 0.5px;
+}
+
+.advance-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 9px 14px;
+  background: var(--status-color);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: filter 0.15s;
+  margin-top: 4px;
+}
+
+.advance-btn:hover { filter: brightness(1.15); }
+.advance-btn:active { filter: brightness(0.9); transform: scale(0.99); }
+.advance-btn i { font-size: 15px; }

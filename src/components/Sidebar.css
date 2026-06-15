@@ -1,0 +1,109 @@
+.sidebar {
+  width: 220px;
+  min-width: 220px;
+  background: #111111;
+  border-right: 1px solid #2C2C2C;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-height: 100vh;
+}
+
+.sidebar-logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 28px;
+  color: #FF4D00;
+  letter-spacing: 1px;
+  line-height: 1.1;
+}
+
+.sidebar-logo span { color: #F5C518; }
+
+.sidebar-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stat-card {
+  background: #1A1A1A;
+  border: 1px solid #2C2C2C;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.stat-label {
+  font-size: 10px;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 28px;
+  line-height: 1;
+  margin-bottom: 2px;
+}
+
+.stat-sub { font-size: 10px; color: #555; }
+
+.stat-card.orange .stat-value { color: #FF4D00; }
+.stat-card.yellow .stat-value { color: #F5C518; font-size: 20px; }
+.stat-card.green .stat-value { color: #39D353; }
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.nav-item:hover { color: #aaa; background: #1A1A1A; }
+
+.nav-item.active {
+  background: rgba(255, 77, 0, 0.12);
+  color: #FF4D00;
+}
+
+.nav-item i { font-size: 16px; }
+
+.sidebar-footer { margin-top: auto; }
+
+.refresh-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 8px 12px;
+  background: transparent;
+  border: 1px solid #2C2C2C;
+  border-radius: 8px;
+  color: #666;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.15s;
+}
+
+.refresh-btn:hover { border-color: #FF4D00; color: #FF4D00; }
+
+.last-update {
+  text-align: center;
+  font-size: 10px;
+  color: #444;
+  margin-top: 8px;
+}
